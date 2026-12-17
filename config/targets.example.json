@@ -1,0 +1,18 @@
+{
+  "5": [
+    {
+      "group": "Cluster Critico A",
+      "url": "https://monitoramento.exemplo.local/view/cluster-a"
+    }
+  ],
+  "10": [
+    {
+      "group": "Cluster Dados B",
+      "url": "https://monitoramento.exemplo.local/view/cluster-b-01"
+    },
+    {
+      "group": "Cluster ML C",
+      "url": "https://monitoramento.exemplo.local/view/cluster-c-01"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+.env
+config/targets.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
